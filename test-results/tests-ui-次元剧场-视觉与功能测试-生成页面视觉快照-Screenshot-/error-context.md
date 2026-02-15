@@ -1,0 +1,369 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - img [ref=e7]
+          - generic [ref=e10]: 次元剧场
+        - generic [ref=e11]:
+          - link "今日热门" [ref=e12] [cursor=pointer]:
+            - /url: /
+            - img [ref=e13]
+            - text: 今日热门
+          - link "题材分类" [ref=e16] [cursor=pointer]:
+            - /url: "#"
+          - link "平台推荐" [ref=e17] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e18]:
+          - button "刷新数据" [ref=e19]:
+            - img [ref=e20]
+            - text: 刷新数据
+          - button [ref=e25] [cursor=pointer]:
+            - img [ref=e26]
+    - main [ref=e29]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - img [ref=e35]
+          - generic [ref=e37]: 2026年2月15日 趋势周报
+        - heading "每日动漫 热门短剧 追踪" [level=1] [ref=e38]
+        - paragraph [ref=e40]: 所有平台的封面图已更换为高可用性的 CDN 源。
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - button "全部" [ref=e44]
+            - button "Bilibili" [ref=e45]
+            - button "抖音/快手" [ref=e46]
+            - button "YouTube" [ref=e47]
+          - generic [ref=e48]:
+            - img [ref=e49]
+            - text: "更新时间: 2026年2月15日"
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - generic [ref=e55]: "1"
+              - img "凡人修仙传" [ref=e57]
+              - generic [ref=e59]:
+                - img [ref=e60]
+                - text: 爆火
+            - generic [ref=e62]:
+              - generic [ref=e64]: Bilibili
+              - heading "凡人修仙传" [level=3] [ref=e65]
+              - paragraph [ref=e66]: 高质量3D动漫巨作。
+              - generic [ref=e67]:
+                - generic [ref=e68]:
+                  - generic [ref=e69]: 当前热度
+                  - generic [ref=e70]: 5.2亿
+                - generic [ref=e71]:
+                  - generic [ref=e72]: 受众
+                  - generic [ref=e73]: 全龄段
+            - link [ref=e74] [cursor=pointer]:
+              - /url: https://www.bilibili.com
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: "2"
+              - img "重生之我在大厂当老板" [ref=e79]
+              - generic [ref=e81]:
+                - img [ref=e82]
+                - text: 爆火
+            - generic [ref=e84]:
+              - generic [ref=e86]: 抖音/快手
+              - heading "重生之我在大厂当老板" [level=3] [ref=e87]
+              - paragraph [ref=e88]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e89]:
+                - generic [ref=e90]:
+                  - generic [ref=e91]: 当前热度
+                  - generic [ref=e92]: 4029万
+                - generic [ref=e93]:
+                  - generic [ref=e94]: 受众
+                  - generic [ref=e95]: 短视频受众
+            - link [ref=e96] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - generic [ref=e99]: "3"
+              - img "这个王妃有点凶" [ref=e101]
+              - generic [ref=e103]:
+                - img [ref=e104]
+                - text: 爆火
+            - generic [ref=e106]:
+              - generic [ref=e108]: 抖音/快手
+              - heading "这个王妃有点凶" [level=3] [ref=e109]
+              - paragraph [ref=e110]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e111]:
+                - generic [ref=e112]:
+                  - generic [ref=e113]: 当前热度
+                  - generic [ref=e114]: 6086万
+                - generic [ref=e115]:
+                  - generic [ref=e116]: 受众
+                  - generic [ref=e117]: 短视频受众
+            - link [ref=e118] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e119]:
+            - generic [ref=e120]:
+              - generic [ref=e121]: "4"
+              - img "我在古代开超市" [ref=e123]
+              - generic [ref=e125]:
+                - img [ref=e126]
+                - text: 爆火
+            - generic [ref=e128]:
+              - generic [ref=e130]: 抖音/快手
+              - heading "我在古代开超市" [level=3] [ref=e131]
+              - paragraph [ref=e132]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e133]:
+                - generic [ref=e134]:
+                  - generic [ref=e135]: 当前热度
+                  - generic [ref=e136]: 6371万
+                - generic [ref=e137]:
+                  - generic [ref=e138]: 受众
+                  - generic [ref=e139]: 短视频受众
+            - link [ref=e140] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e141]:
+            - generic [ref=e142]:
+              - generic [ref=e143]: "5"
+              - img "最强反派系统" [ref=e145]
+              - generic [ref=e147]:
+                - img [ref=e148]
+                - text: 爆火
+            - generic [ref=e150]:
+              - generic [ref=e152]: 抖音/快手
+              - heading "最强反派系统" [level=3] [ref=e153]
+              - paragraph [ref=e154]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e155]:
+                - generic [ref=e156]:
+                  - generic [ref=e157]: 当前热度
+                  - generic [ref=e158]: 4770万
+                - generic [ref=e159]:
+                  - generic [ref=e160]: 受众
+                  - generic [ref=e161]: 短视频受众
+            - link [ref=e162] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e163]:
+            - generic [ref=e164]:
+              - generic [ref=e165]: "6"
+              - img "校花的贴身高手动漫版" [ref=e167]
+              - generic [ref=e169]:
+                - img [ref=e170]
+                - text: 爆火
+            - generic [ref=e172]:
+              - generic [ref=e174]: 抖音/快手
+              - heading "校花的贴身高手动漫版" [level=3] [ref=e175]
+              - paragraph [ref=e176]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e177]:
+                - generic [ref=e178]:
+                  - generic [ref=e179]: 当前热度
+                  - generic [ref=e180]: 3670万
+                - generic [ref=e181]:
+                  - generic [ref=e182]: 受众
+                  - generic [ref=e183]: 短视频受众
+            - link [ref=e184] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e185]:
+            - generic [ref=e186]:
+              - generic [ref=e187]: "7"
+              - img "龙王赘婿之动漫篇" [ref=e189]
+              - generic [ref=e191]:
+                - img [ref=e192]
+                - text: 上升
+            - generic [ref=e195]:
+              - generic [ref=e197]: 抖音/快手
+              - heading "龙王赘婿之动漫篇" [level=3] [ref=e198]
+              - paragraph [ref=e199]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e200]:
+                - generic [ref=e201]:
+                  - generic [ref=e202]: 当前热度
+                  - generic [ref=e203]: 5658万
+                - generic [ref=e204]:
+                  - generic [ref=e205]: 受众
+                  - generic [ref=e206]: 短视频受众
+            - link [ref=e207] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e208]:
+            - generic [ref=e209]:
+              - generic [ref=e210]: "8"
+              - img "逃出大英博物馆" [ref=e212]
+              - generic [ref=e214]:
+                - img [ref=e215]
+                - text: 上升
+            - generic [ref=e218]:
+              - generic [ref=e220]: 抖音/快手
+              - heading "逃出大英博物馆" [level=3] [ref=e221]
+              - paragraph [ref=e222]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e223]:
+                - generic [ref=e224]:
+                  - generic [ref=e225]: 当前热度
+                  - generic [ref=e226]: 4959万
+                - generic [ref=e227]:
+                  - generic [ref=e228]: 受众
+                  - generic [ref=e229]: 短视频受众
+            - link [ref=e230] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e231]:
+            - generic [ref=e232]:
+              - generic [ref=e233]: "9"
+              - img "大奉打更人" [ref=e235]
+              - generic [ref=e237]:
+                - img [ref=e238]
+                - text: 上升
+            - generic [ref=e241]:
+              - generic [ref=e243]: 抖音/快手
+              - heading "大奉打更人" [level=3] [ref=e244]
+              - paragraph [ref=e245]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e246]:
+                - generic [ref=e247]:
+                  - generic [ref=e248]: 当前热度
+                  - generic [ref=e249]: 4473万
+                - generic [ref=e250]:
+                  - generic [ref=e251]: 受众
+                  - generic [ref=e252]: 短视频受众
+            - link [ref=e253] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e254]:
+            - generic [ref=e255]:
+              - generic [ref=e256]: "10"
+              - img "斗罗大陆之绝世唐门" [ref=e258]
+              - generic [ref=e260]:
+                - img [ref=e261]
+                - text: 上升
+            - generic [ref=e264]:
+              - generic [ref=e266]: 抖音/快手
+              - heading "斗罗大陆之绝世唐门" [level=3] [ref=e267]
+              - paragraph [ref=e268]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e269]:
+                - generic [ref=e270]:
+                  - generic [ref=e271]: 当前热度
+                  - generic [ref=e272]: 6110万
+                - generic [ref=e273]:
+                  - generic [ref=e274]: 受众
+                  - generic [ref=e275]: 短视频受众
+            - link [ref=e276] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e277]:
+            - generic [ref=e278]:
+              - generic [ref=e279]: "11"
+              - img "吞噬星空短剧版" [ref=e281]
+              - generic [ref=e283]:
+                - img [ref=e284]
+                - text: 上升
+            - generic [ref=e287]:
+              - generic [ref=e289]: 抖音/快手
+              - heading "吞噬星空短剧版" [level=3] [ref=e290]
+              - paragraph [ref=e291]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e292]:
+                - generic [ref=e293]:
+                  - generic [ref=e294]: 当前热度
+                  - generic [ref=e295]: 6801万
+                - generic [ref=e296]:
+                  - generic [ref=e297]: 受众
+                  - generic [ref=e298]: 短视频受众
+            - link [ref=e299] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e300]:
+            - generic [ref=e301]:
+              - generic [ref=e302]: "12"
+              - img "完美世界剪辑版" [ref=e304]
+              - generic [ref=e306]:
+                - img [ref=e307]
+                - text: 上升
+            - generic [ref=e310]:
+              - generic [ref=e312]: 抖音/快手
+              - heading "完美世界剪辑版" [level=3] [ref=e313]
+              - paragraph [ref=e314]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e315]:
+                - generic [ref=e316]:
+                  - generic [ref=e317]: 当前热度
+                  - generic [ref=e318]: 9992万
+                - generic [ref=e319]:
+                  - generic [ref=e320]: 受众
+                  - generic [ref=e321]: 短视频受众
+            - link [ref=e322] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e323]:
+            - generic [ref=e324]:
+              - generic [ref=e325]: "13"
+              - img "一念永恒精编" [ref=e327]
+              - generic [ref=e329]:
+                - img [ref=e330]
+                - text: 上升
+            - generic [ref=e333]:
+              - generic [ref=e335]: 抖音/快手
+              - heading "一念永恒精编" [level=3] [ref=e336]
+              - paragraph [ref=e337]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e338]:
+                - generic [ref=e339]:
+                  - generic [ref=e340]: 当前热度
+                  - generic [ref=e341]: 7542万
+                - generic [ref=e342]:
+                  - generic [ref=e343]: 受众
+                  - generic [ref=e344]: 短视频受众
+            - link [ref=e345] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e346]:
+            - generic [ref=e347]:
+              - generic [ref=e348]: "14"
+              - img "神印王座短剧" [ref=e350]
+              - generic [ref=e352]:
+                - img [ref=e353]
+                - text: 上升
+            - generic [ref=e356]:
+              - generic [ref=e358]: 抖音/快手
+              - heading "神印王座短剧" [level=3] [ref=e359]
+              - paragraph [ref=e360]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e361]:
+                - generic [ref=e362]:
+                  - generic [ref=e363]: 当前热度
+                  - generic [ref=e364]: 9428万
+                - generic [ref=e365]:
+                  - generic [ref=e366]: 受众
+                  - generic [ref=e367]: 短视频受众
+            - link [ref=e368] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e369]:
+            - generic [ref=e370]:
+              - generic [ref=e371]: "15"
+              - img "遮天：九龙拉棺" [ref=e373]
+              - generic [ref=e375]:
+                - img [ref=e376]
+                - text: 上升
+            - generic [ref=e379]:
+              - generic [ref=e381]: 抖音/快手
+              - heading "遮天：九龙拉棺" [level=3] [ref=e382]
+              - paragraph [ref=e383]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e384]:
+                - generic [ref=e385]:
+                  - generic [ref=e386]: 当前热度
+                  - generic [ref=e387]: 3847万
+                - generic [ref=e388]:
+                  - generic [ref=e389]: 受众
+                  - generic [ref=e390]: 短视频受众
+            - link [ref=e391] [cursor=pointer]:
+              - /url: https://www.douyin.com
+          - generic [ref=e392]:
+            - generic [ref=e393]:
+              - generic [ref=e394]: "16"
+              - img "凡人修仙传：再入仙界" [ref=e396]
+              - generic [ref=e398]:
+                - img [ref=e399]
+                - text: 上升
+            - generic [ref=e402]:
+              - generic [ref=e404]: 抖音/快手
+              - heading "凡人修仙传：再入仙界" [level=3] [ref=e405]
+              - paragraph [ref=e406]: 目前在短视频平台极具流量的动漫短剧作品，单集互动量破万。
+              - generic [ref=e407]:
+                - generic [ref=e408]:
+                  - generic [ref=e409]: 当前热度
+                  - generic [ref=e410]: 2346万
+                - generic [ref=e411]:
+                  - generic [ref=e412]: 受众
+                  - generic [ref=e413]: 短视频受众
+            - link [ref=e414] [cursor=pointer]:
+              - /url: https://www.douyin.com
+    - contentinfo [ref=e415]:
+      - paragraph [ref=e417]: 个人动漫短剧追踪工具 · 2026
+  - button "Open Next.js Dev Tools" [ref=e423] [cursor=pointer]:
+    - img [ref=e424]
+  - alert [ref=e427]
+```
